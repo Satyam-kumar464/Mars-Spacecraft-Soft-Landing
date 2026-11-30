@@ -3,7 +3,7 @@
 ### Three-Phase Atmospheric Entry, Parachute Descent and PID-Controlled Landing Using MATLAB, Simulink and Simscape
 
 <p align="center">
-  <img src="animation/landing_animation.gif" alt="Mars spacecraft soft landing animation" width="90%">
+  <img src="animation/mars_landing.gif" alt="Mars spacecraft soft landing animation" width="90%">
 </p>
 
 This project presents the mathematical modelling and simulation of a spacecraft performing a controlled soft landing on Mars. The descent is divided into three phases: atmospheric entry, parachute-assisted deceleration, and final powered descent using a PID-based control system.
